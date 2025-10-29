@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "178874832609",
+    "project_id": "busya-7da15",
+    "storage_bucket": "busya-7da15.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:178874832609:android:e54e0c8850f25ad27c49a0",
+        "android_client_info": {
+          "package_name": "com.example.busya"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1mYMV34KhWd1m0TI5zc5eW3KThSTqeqc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
